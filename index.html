@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio Management Services (PMS) · Marfatia Stock Broking</title>
+<meta name="description" content="SEBI-registered Portfolio Management Services (INP000005117) by Marfatia Stock Broking, Vadodara. Minimum ₹50 lakh, discretionary equity portfolios in your own demat, APMI member.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A2A1C;--forest:#0C7338;--lime:#9BCC1C;--gold:#C7900A;--ivory:#F6F8F4;--line:#E3E9E1;--mut:#5C6B60;--txt:#152B1F}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.65 Inter,system-ui,sans-serif;color:var(--txt);background:var(--ivory)}
+h1,h2{font-family:Lora,Georgia,serif}
+a{color:var(--forest)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+/* ---------- progress + header ---------- */
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--lime),var(--gold));z-index:60}
+.hd{position:sticky;top:0;z-index:50;background:rgba(10,42,28,.86);backdrop-filter:blur(10px);color:#DFF0E4}
+.hd .wrap{display:flex;align-items:center;gap:20px;padding:13px 24px}
+.hd b{color:var(--lime)}.hd a{color:#CBE3D2;text-decoration:none;font-size:.9rem}
+.hd a:hover{color:#fff}.hd .sp{flex:1}
+.hd .lg{font-weight:800;letter-spacing:.4px}
+/* ---------- hero ---------- */
+.hero{position:relative;background:radial-gradient(1200px 500px at 75% -10%,#11563A 0%,var(--ink) 55%);color:#EAF6ED;overflow:hidden;padding:84px 0 150px}
+.orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5;animation:drift 16s ease-in-out infinite alternate}
+.orb.a{width:420px;height:420px;background:#0F7A3F;top:-140px;left:-120px}
+.orb.b{width:360px;height:360px;background:#C7900A33;bottom:-160px;right:8%;animation-duration:22s}
+@keyframes drift{to{transform:translate(46px,30px) scale(1.08)}}
+.gl{position:absolute;font-weight:800;color:rgba(155,204,28,.14);animation:floaty 14s ease-in-out infinite;user-select:none}
+@keyframes floaty{50%{transform:translateY(-26px) rotate(6deg)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.kick{letter-spacing:3px;font-size:.72rem;font-weight:800;color:var(--gold);text-transform:uppercase}
+.hero h1{font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1.12;margin:12px 0}
+.hero h1 em{font-style:normal;background:linear-gradient(92deg,var(--lime),#E8C766);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:560px;color:#CFE6D6;font-size:1.02rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 4px}
+.chip{border:1px solid rgba(155,204,28,.4);background:rgba(155,204,28,.08);color:#D9EFC2;font-size:.74rem;font-weight:700;padding:6px 12px;border-radius:99px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;border-radius:12px;padding:13px 20px;font-weight:800;text-decoration:none;font-size:.92rem;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{position:relative;background:linear-gradient(92deg,#0F8A44,#0C7338);color:#fff;box-shadow:0 14px 32px rgba(8,60,32,.45)}
+.btn.gold::after{content:"";position:absolute;inset:0;border-radius:12px;box-shadow:0 0 0 0 rgba(155,204,28,.6);animation:pulse 2.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 14px rgba(155,204,28,0)}100%{box-shadow:0 0 0 0 rgba(155,204,28,0)}}
+.btn.ghosty{border:1px solid rgba(223,240,228,.35);color:#EAF6ED}
+.btn.ghosty:hover{background:rgba(255,255,255,.08)}
+/* rotating seal */
+.seal{justify-self:center;position:relative;width:230px;height:230px}
+.seal svg{width:100%;height:100%;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.seal .core{position:absolute;inset:52px;border-radius:50%;background:rgba(255,255,255,.05);border:1px solid rgba(155,204,28,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.seal .core b{font-size:1.5rem;color:var(--lime)}.seal .core span{font-size:.62rem;letter-spacing:1.6px;color:#BBD9C4}
+/* sparkline */
+.spark{position:absolute;left:0;right:0;bottom:64px;height:120px;opacity:.5;pointer-events:none}
+.spark path{fill:none;stroke:url(#sg);stroke-width:2.5;stroke-dasharray:2600;stroke-dashoffset:2600;animation:draw 4s ease forwards .4s}
+.spark .area{fill:url(#ag);stroke:none;opacity:0;animation:fadein 2s ease forwards 2.4s}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadein{to{opacity:1}}
+/* ---------- facts overlap ---------- */
+.facts{margin-top:-86px;position:relative;z-index:5}
+.facts .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 18px;text-align:center;box-shadow:0 18px 44px rgba(10,42,28,.10);transition:transform .3s}
+.fact:hover{transform:translateY(-5px)}
+.fact .n{font:800 1.7rem/1.1 Inter;color:var(--forest)}
+.fact .n small{font-size:.9rem}
+.fact .l{font-size:.72rem;color:var(--mut);margin-top:6px;letter-spacing:.2px}
+/* ---------- sections ---------- */
+section{padding:64px 0}
+.sechead{max-width:640px;margin-bottom:28px}
+.sechead .kick{color:var(--gold)}
+.sechead h2{font-size:2rem;color:var(--ink);margin:8px 0 10px}
+.sechead p{color:var(--mut)}
+.cols{display:grid;grid-template-columns:1fr 340px;gap:34px;align-items:start}
+/* compare card */
+.cmp{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 12px 34px rgba(10,42,28,.08)}
+.cmp .row{display:grid;grid-template-columns:1.1fr 1fr 1fr;font-size:.84rem}
+.cmp .row>div{padding:11px 14px;border-bottom:1px solid var(--line)}
+.cmp .row.h>div{background:var(--ink);color:#DFF0E4;font-weight:700;border:0}
+.cmp .row>div:first-child{color:var(--mut)}
+.cmp .row b{color:var(--forest)}
+/* feature cards */
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden}
+.fcard::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--forest),var(--lime))}
+.fcard:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(10,42,28,.14)}
+.fcard .ic{font-size:1.6rem}
+.fcard h3{margin:10px 0 6px;font-size:1.02rem;color:var(--ink)}
+.fcard p{font-size:.88rem;color:var(--mut)}
+/* timeline */
+.tl{position:relative;margin:10px 0 0;padding-left:34px}
+.tl::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--lime),var(--forest))}
+.tl li{list-style:none;position:relative;padding:0 0 26px 10px}
+.tl li::before{content:"";position:absolute;left:-29px;top:4px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--forest);transition:transform .3s}
+.tl li:hover::before{transform:scale(1.35);border-color:var(--gold)}
+.tl b{color:var(--ink)}
+.tl p{font-size:.9rem;color:var(--mut);margin-top:2px}
+/* rights band */
+.rights{background:linear-gradient(120deg,var(--ink),#0E3A26);color:#EAF6ED;border-radius:24px;padding:44px;position:relative;overflow:hidden}
+.rights::after{content:"₹";position:absolute;right:30px;bottom:-30px;font-size:11rem;font-weight:800;color:rgba(155,204,28,.07)}
+.rights h2{color:#fff;font-size:1.7rem;margin-bottom:6px}
+.rights .kick{color:var(--gold)}
+.rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.rcell{background:rgba(255,255,255,.05);border:1px solid rgba(155,204,28,.25);border-radius:14px;padding:16px}
+.rcell b{display:block;font-size:1.15rem;color:var(--lime)}
+.rcell span{font-size:.78rem;color:#C9E2D0}
+.rights .fine{margin-top:18px;font-size:.8rem;color:#A8C9B3}
+/* rail */
+.rail{position:sticky;top:78px}
+.rail .box{background:#fff;border-radius:18px;border:1px solid var(--line);box-shadow:0 18px 44px rgba(10,42,28,.10);overflow:hidden}
+.rail h3{margin:0;padding:12px 18px;font:800 .72rem/1 Inter;letter-spacing:2px;text-transform:uppercase;color:#fff;background:linear-gradient(92deg,var(--gold),#E0B34C)}
+.rail h3.g{background:linear-gradient(92deg,var(--forest),#0F8A44)}
+.rail a.big{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line);font-weight:700;font-size:.88rem;text-decoration:none;color:var(--txt);transition:background .2s,padding-left .2s}
+.rail a.big small{display:block;font-weight:400;color:var(--mut);font-size:.72rem}
+.rail a.big .ar{color:var(--gold);transition:transform .25s}
+.rail a.big:hover{background:#F4FAF5;padding-left:24px}
+.rail a.big:hover .ar{transform:translateX(5px)}
+/* faq */
+.faq details{border:1px solid var(--line);border-radius:14px;background:#fff;margin:10px 0;overflow:hidden;transition:box-shadow .25s}
+.faq details[open]{box-shadow:0 14px 34px rgba(10,42,28,.10)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:15px 18px;font-weight:700;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .ch{transition:transform .3s;color:var(--gold);font-weight:800}
+.faq details[open] summary .ch{transform:rotate(135deg)}
+.faq .body{padding:0 18px 15px;color:var(--mut);font-size:.92rem}
+/* cta band */
+.ctaband{background:linear-gradient(92deg,var(--forest),#0F8A44);border-radius:24px;color:#fff;padding:38px 44px;display:flex;gap:24px;align-items:center;flex-wrap:wrap;box-shadow:0 24px 56px rgba(10,60,34,.35)}
+.ctaband h2{font-size:1.6rem}
+.ctaband .sp{flex:1}
+/* footer */
+.foot{padding:34px 0 44px;border-top:1px solid var(--line);font-size:.78rem;color:var(--mut)}
+.foot .legal a{font-weight:700;margin-right:12px}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.32s}
+@media(max-width:960px){.hero .wrap{grid-template-columns:1fr}.seal{display:none}.facts .grid{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.rail{position:static}.feat{grid-template-columns:1fr}.rgrid{grid-template-columns:repeat(2,1fr)}.cmp .row{font-size:.78rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head>
+<body>
+<div id="prog"></div>
+<header class="hd"><div class="wrap">
+  <div class="lg">MARFATIA <b>STOCK BROKING</b></div>
+  <a href="/">Home</a><a href="/#products">Products</a><a href="/open-account.html">Open Demat</a>
+  <div class="sp"></div><a href="/login.html" style="font-weight:800;color:#fff">Investor Login</a>
+</div></header>
+
+<div class="hero">
+  <span class="orb a"></span><span class="orb b"></span>
+  <span class="gl" style="left:6%;top:20%;font-size:2.4rem">₹</span>
+  <span class="gl" style="left:30%;bottom:18%;font-size:1.6rem;animation-delay:2s">%</span>
+  <span class="gl" style="right:26%;top:14%;font-size:1.3rem;animation-delay:1s">▲</span>
+  <span class="gl" style="right:8%;bottom:30%;font-size:2rem;animation-delay:3s">₹</span>
+  <svg class="spark" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="sg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9BCC1C"/><stop offset="1" stop-color="#E8C766"/></linearGradient>
+      <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(155,204,28,.20)"/><stop offset="1" stop-color="rgba(155,204,28,0)"/></linearGradient>
+    </defs>
+    <path class="area" d="M0 96 L80 88 L160 92 L240 76 L320 82 L400 64 L480 70 L560 52 L640 60 L720 44 L800 50 L880 34 L960 40 L1040 24 L1120 30 L1200 14 L1200 120 L0 120 Z"/>
+    <path d="M0 96 L80 88 L160 92 L240 76 L320 82 L400 64 L480 70 L560 52 L640 60 L720 44 L800 50 L880 34 L960 40 L1040 24 L1120 30 L1200 14"/>
+  </svg>
+  <div class="wrap">
+    <div>
+      <div class="kick rv">Product · Wealth Management</div>
+      <h1 class="rv d1">Portfolio Management <em>Services</em></h1>
+      <p class="sub rv d2">A professionally managed portfolio of listed securities held in <b>your own name</b> — built and run by Marfatia's SEBI-registered portfolio desk in Vadodara, with the direct access only a 30-year Gujarat house can offer.</p>
+      <div class="chips rv d3">
+        <span class="chip">SEBI Portfolio Manager · INP000005117</span>
+        <span class="chip">APMI Member</span>
+        <span class="chip">Registered 26 May 2016</span>
+      </div>
+      <div class="ctas rv d4">
+        <a class="btn gold" href="tel:18005702650">📞 Talk to the PMS desk — 1800 570 2650</a>
+        <a class="btn ghosty" href="/#contact">Request a callback</a>
+        <a class="btn ghosty" href="/open-account.html">Open your demat first →</a>
+      </div>
+    </div>
+    <div class="seal rv d2" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><defs><path id="cir" d="M50,50 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0"/></defs>
+        <text font-size="7.3" fill="#9BCC1C" font-weight="700" letter-spacing="2.5"><textPath href="#cir">SEBI REGISTERED · APMI MEMBER · SINCE 1994 · VADODARA · </textPath></text></svg>
+      <div class="core"><b data-count="30">0</b><span>YEARS OF<br>MARKET TRUST</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="facts wrap">
+  <div class="grid">
+    <div class="fact rv"><div class="n">₹<span data-count="50">0</span> <small>lakh</small></div><div class="l">Minimum investment (SEBI rule)</div></div>
+    <div class="fact rv d1"><div class="n"><span data-count="63">0</span></div><div class="l">Client portfolios (APMI · FY 2025-26)</div></div>
+    <div class="fact rv d2"><div class="n">₹<span data-count="81.8">0</span> <small>cr</small></div><div class="l">Assets under management (APMI · FY 2025-26)</div></div>
+    <div class="fact rv d3"><div class="n">Your name</div><div class="l">Securities stay in your own demat</div></div>
+    <div class="fact rv d4"><div class="n">Vadodara</div><div class="l">Managed from our Gujarat HQ, since 1994</div></div>
+  </div>
+</div>
+
+<section id="body"><div class="wrap cols">
+  <div>
+    <div class="sechead rv"><div class="kick">Understand it</div><h2>What PMS is — in one minute</h2>
+      <p>Under the SEBI (Portfolio Managers) Regulations, 2020, a portfolio manager invests directly on your behalf: stocks are bought in <b>your demat account</b>, so you always see exactly what you own. No pooled units — the portfolio is yours, the strategy is tailored, the manager personally answerable to you.</p></div>
+
+    <div class="cmp rv d1" aria-label="PMS vs mutual fund comparison">
+      <div class="row h"><div>At a glance</div><div>PMS</div><div>Mutual Fund</div></div>
+      <div class="row"><div>You own</div><div><b>Stocks, in your demat</b></div><div>Units of a pool</div></div>
+      <div class="row"><div>Tailoring</div><div><b>Customised to you</b></div><div>Same for all unit-holders</div></div>
+      <div class="row"><div>Minimum</div><div><b>₹50 lakh (SEBI)</b></div><div>From ₹100–₹500</div></div>
+      <div class="row"><div>Taxation</div><div><b>As direct equity, per transaction</b></div><div>On redemption of units</div></div>
+      <div class="row"><div>Best for</div><div><b>HNIs seeking direct ownership</b></div><div>Every wallet size</div></div>
+    </div>
+
+    <div class="sechead rv" style="margin-top:52px"><div class="kick">The Marfatia way</div><h2>How we run it</h2></div>
+    <div class="feat">
+      <div class="fcard rv"><div class="ic">🤝</div><h3>A named desk, not a call centre</h3><p>Your portfolio is overseen by Principal Officer <b>Mr. Chintan Majmundar</b>, with the MD's desk (<b>Mr. Rahul Mehta</b>) a phone call away — access only a Gujarat-rooted house offers.</p></div>
+      <div class="fcard rv d1"><div class="ic">🔬</div><h3>Full-platform research</h3><p>Insight drawn from Marfatia's complete brokerage platform — equity, F&amp;O, commodity, currency, IPOs and mutual funds — serving Gujarat's investors since 1994.</p></div>
+      <div class="fcard rv d2"><div class="ic">📊</div><h3>Transparent by regulation &amp; habit</h3><p>Monthly performance reported to <b>APMI</b> under standardised norms; your holdings, transactions and reports visible anytime on the dedicated client portal.</p></div>
+    </div>
+
+    <div class="sechead rv" style="margin-top:52px"><div class="kick">Your journey</div><h2>Getting started — five steps</h2></div>
+    <ul class="tl">
+      <li class="rv"><b>Conversation &amp; suitability.</b><p>Goals, horizon and risk appetite with the PMS desk — no forms first, just a proper talk.</p></li>
+      <li class="rv d1"><b>Read the Disclosure Document.</b><p>Fees, risks and approach in writing. Take your time; ask anything.</p></li>
+      <li class="rv d2"><b>Agreements &amp; KYC.</b><p>PMS agreement plus a demat account in your name — <a href="/open-account.html">open one online in ~10 minutes →</a></p></li>
+      <li class="rv d3"><b>Fund the portfolio.</b><p>₹50 lakh minimum, as cash or approved securities.</p></li>
+      <li class="rv d4"><b>Reviews &amp; reporting.</b><p>Portal access from day one; scheduled reviews with the desk.</p></li>
+    </ul>
+
+    <div class="rights rv" style="margin-top:52px">
+      <div class="kick">Know your rights</div>
+      <h2>SEBI's investor protections, built in</h2>
+      <div class="rgrid">
+        <div class="rcell"><b>₹0</b><span>Upfront fees — prohibited entirely</span></div>
+        <div class="rcell"><b>0.5% cap</b><span>Operating expenses, of average AUM yearly</span></div>
+        <div class="rcell"><b>3·2·1%</b><span>Maximum exit load, years 1·2·3 — nil after</span></div>
+        <div class="rcell"><b>Direct</b><span>On-boarding option, without distributor commissions</span></div>
+      </div>
+      <div class="fine">Exact fees for your account are set out in your agreement and the Disclosure Document — available by email from the Compliance Officer.</div>
+    </div>
+
+    <div class="sechead rv" style="margin-top:52px"><div class="kick">Straight answers</div><h2>Questions investors actually ask</h2></div>
+    <div class="faq">
+      <details class="rv"><summary>PMS vs mutual funds — the real difference? <span class="ch">＋</span></summary><div class="body">Ownership and tailoring. In PMS the shares sit in your demat account and the portfolio can be customised; a mutual fund gives you units of a common pool. Taxation in PMS is as if you traded directly — capital gains arise on each portfolio transaction in your name.</div></details>
+      <details class="rv d1"><summary>Is ₹50 lakh the minimum forever? <span class="ch">＋</span></summary><div class="body">₹50 lakh is SEBI's minimum for entering PMS. Keeping the portfolio at or above that level, top-ups and partial withdrawals are handled as per your agreement.</div></details>
+      <details class="rv d2"><summary>Can I see my holdings whenever I want? <span class="ch">＋</span></summary><div class="body">Yes — every holding and transaction is visible on the PMS client portal (links panel), plus periodic statements. The securities are in your own demat, so depository statements show them too.</div></details>
+      <details class="rv d3"><summary>Who regulates this and where do I check? <span class="ch">＋</span></summary><div class="body">SEBI, under the Portfolio Managers Regulations 2020. Verify registration INP000005117 on SEBI's portfolio-manager directory, and see standardised industry data on APMI.</div></details>
+      <details class="rv d4"><summary>What if I have a complaint? <span class="ch">＋</span></summary><div class="body">Start with our Compliance Officer; escalate to SEBI SCORES and the SMART ODR portal if needed — the full ladder with timelines is on our <a href="/grievance.html">Grievances page</a>.</div></details>
+    </div>
+  </div>
+
+  <aside class="rail rv d2">
+    <div class="box">
+      <h3 class="g">Apply &amp; access</h3>
+      <a class="big" href="tel:18005702650"><span>📞 PMS desk — 1800 570 2650<small>Mon–Sat · Vadodara HQ</small></span><span class="ar">→</span></a>
+      <a class="big" href="/#contact"><span>📝 Request a callback<small>We call within a working day</small></span><span class="ar">→</span></a>
+      <a class="big" href="/open-account.html"><span>🚀 Open demat account online<small>Required for PMS · free · ~10 min</small></span><span class="ar">→</span></a>
+      <a class="big" href="https://marfatia.wealthmagic.in/" target="_blank" rel="noopener"><span>📊 PMS client reports — login<small>Holdings, transactions &amp; performance</small></span><span class="ar">→</span></a>
+      <a class="big" href="/login.html"><span>🔐 Investor services portal<small>Applications, KYC &amp; documents</small></span><span class="ar">→</span></a>
+      <h3>Compliance &amp; documents</h3>
+      <a class="big" href="mailto:compliance@marfatia.net"><span>📄 PMS Disclosure Document<small>By email from the Compliance Officer</small></span><span class="ar">→</span></a>
+      <a class="big" href="/investor-charter.html"><span>🏛️ Investor Charter</span><span class="ar">→</span></a>
+      <a class="big" href="/grievance.html"><span>🤝 Grievance ladder · 21 days</span><span class="ar">→</span></a>
+      <a class="big" href="https://scores.sebi.gov.in/" target="_blank" rel="noopener"><span>⚖️ SEBI SCORES</span><span class="ar">→</span></a>
+      <a class="big" href="https://smartodr.in/" target="_blank" rel="noopener"><span>🧾 SMART ODR</span><span class="ar">→</span></a>
+      <a class="big" href="https://www.apmiindia.org/" target="_blank" rel="noopener"><span>📈 APMI — industry data</span><span class="ar">→</span></a>
+      <a class="big" href="/disclosures.html"><span>📌 Mandatory disclosures</span><span class="ar">→</span></a>
+      <h3 class="g">Updates &amp; learning</h3>
+      <a class="big" href="https://medium.com/@marfatiabroking" target="_blank" rel="noopener"><span>✍️ PMS explainers on Medium</span><span class="ar">→</span></a>
+      <a class="big" href="/#markets"><span>📉 Live markets</span><span class="ar">→</span></a>
+      <a class="big" href="/#blogs"><span>📰 Blogs &amp; market notes</span><span class="ar">→</span></a>
+    </div>
+  </aside>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="ctaband rv">
+    <div><h2>One conversation is the right first step.</h2><div style="opacity:.9;font-size:.94rem">No forms, no pressure — tell us your goals; we'll tell you honestly if PMS fits.</div></div>
+    <div class="sp"></div>
+    <a class="btn" style="background:#fff;color:var(--forest)" href="tel:18005702650">📞 1800 570 2650</a>
+    <a class="btn ghosty" style="border-color:rgba(255,255,255,.5)" href="/#contact">Request a callback</a>
+  </div>
+</div></section>
+
+<div class="foot"><div class="wrap">
+  <div class="legal" style="margin-bottom:8px"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/investor-charter.html">Investor Charter</a><a href="/grievance.html">Grievances</a><a href="/disclosures.html">Disclosures</a></div>
+  Marfatia Stock Broking Pvt. Ltd. · SEBI Portfolio Manager INP000005117 · Principal Officer: Mr. Chintan Majmundar, compliance@marfatia.net, 9925002610 · 216–219 Glacier Complex, Jetalpur Road, Vadodara<br>
+  PMS investments are subject to market risks. Read the Disclosure Document carefully before investing. Past performance is not indicative of future returns. Minimum investment ₹50,00,000 as per SEBI regulations. This page is informational and is not investment advice or a solicitation.
+</div></div>
+
+<script>
+(function(){
+"use strict";
+var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* scroll progress */
+var prog = document.getElementById("prog");
+addEventListener("scroll", function(){
+  var h = document.documentElement;
+  prog.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + "%";
+}, { passive: true });
+/* reveal on scroll */
+var io = new IntersectionObserver(function(es){
+  es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+}, { threshold: .14 });
+document.querySelectorAll(".rv").forEach(function(el){ io.observe(el); });
+/* count-up */
+function countUp(el){
+  var target = parseFloat(el.dataset.count), dec = (String(el.dataset.count).split(".")[1] || "").length;
+  if(reduce){ el.textContent = target.toFixed(dec); return; }
+  var t0 = null;
+  function step(t){
+    if(!t0) t0 = t;
+    var p = Math.min((t - t0) / 1400, 1);
+    el.textContent = (target * (1 - Math.pow(1 - p, 3))).toFixed(dec);
+    if(p < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+var co = new IntersectionObserver(function(es){
+  es.forEach(function(e){ if(e.isIntersecting){ countUp(e.target); co.unobserve(e.target); } });
+}, { threshold: .6 });
+document.querySelectorAll("[data-count]").forEach(function(el){ co.observe(el); });
+/* gentle hero parallax */
+var hero = document.querySelector(".hero");
+if(hero && !reduce){
+  hero.addEventListener("mousemove", function(ev){
+    var r = hero.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width - .5, y = (ev.clientY - r.top) / r.height - .5;
+    hero.querySelectorAll(".gl").forEach(function(g, i){
+      g.style.transform = "translate(" + x * (10 + i * 6) + "px," + y * (8 + i * 5) + "px)";
+    });
+  });
+}
+})();
+</script>
+</body></html>
